@@ -6,7 +6,7 @@
 
 Oscar Alfredo Padilla Jr.
 
-Riverside, Ca | oscar.padi@outlook.com
+Riverside, Ca | oscar.padi@outlook.com |
 [LinkedIn](www.linkedin.com/in/oscar-padilla-jr-76b9a93a2)
 
 Summary
