@@ -1,3 +1,7 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) |
+[kilauea](kilauea.html) | [NYCovid19](NYCovid19.html) |
+[USwildfire](USwildfire.html) | [Lake](Lake.html)
+---
 ## Covid-19 rates and cases numbers in New York City
 ! [A short video of the map to show comparison of Covid-19 rates to case counts in Ney York City](images/DiseaseMapping_OP_vid.mp4)
 
