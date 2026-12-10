@@ -2,6 +2,7 @@
 [kilauea](kilauea.html) | [NYCovid19](NYCovid19.html) |
 [USwildfire](USwildfire.html) | [Lake](Lake.html)
 ---
+[Download as PDF](yourname-resume.pdf)
 
 Oscar Alfredo Padilla Jr.
 
