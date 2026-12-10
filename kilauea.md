@@ -1,3 +1,7 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) |
+[kilauea](kilauea.html) | [NYCovid19](NYCovid19.html) |
+[USwildfire](USwildfire.html) | [Lake](Lake.html)
+---
 ## Kilauea Volcanic Eruption of 2018
 ! [Short video of the map layers used to create a comparison of events during the Kilauea Volcanic Eruption in 2018](images/Kilauea_Eruption_Event_2018_OP_vid.mp4)
 
