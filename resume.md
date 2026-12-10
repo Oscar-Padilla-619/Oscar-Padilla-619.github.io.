@@ -3,3 +3,23 @@
 [USwildfire](USwildfire.html) | [Lake](Lake.html)
 ---
 
+Oscar Alfredo Padilla Jr.
+
+Riverside, Ca | oscar.padi@outlook.com
+[LinkedIn](www.linkedin.com/in/oscar-padilla-jr-76b9a93a2)
+
+Summary
+
+Reliable and motivated full-time student seeking part-time employment, where I can settle for one to two years as I pursue my education. Dependable, punctual, and eager to contribute in any work environment.
+
+Technical Skills
+
+• Languages: Python
+
+• Tools & Platforms: ArcGIS Pro, ArcGIS Online, GitHub, Microsoft Office, Google Suite 
+
+
+Education
+
+Associates for Transfer in Geology | Associates for Transfer in Mathematics  | Riverside City College
+Graduated: June 2027
