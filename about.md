@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[kilauea](kilauea.html) | [NYCovid19](NYCovid19.html) |
-[USwildfire](USwildfire.html) | [Lake](Lake.html)
+[kilauea Displacement](kilauea.html) | [New York Covid-19](NYCovid19.html) |
+[United States Wildfires](USwildfire.html) | [Lake District National Park](Lake.html)
 
 ---
 
