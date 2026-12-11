@@ -6,9 +6,9 @@
 
 # [Map title: what it shows, not "Lab 7"]
 **Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
-**Completed:** [Month Year]
+**Completed:** [November 2026]
 ![Description of the map for screen readers](images/yourfile.png)
-*Interactive version, live as of [Month Year]: [public link]*
+*Interactive version, live as of [November 2026]: [[public link](https://storymaps.arcgis.com/stories/9859ca55a64f46119f4a5a0ac83daa4d)]*
 ## The question
 [What geographic question does this map answer?]
 ## Data
