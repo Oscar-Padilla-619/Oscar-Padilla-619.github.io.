@@ -4,7 +4,7 @@
 
 ---
 
-# [Fire Outbreaks within The United States]
+# Fire Outbreaks within The United States
 **Tools:** ArcGIS Online
 **Completed:** November 2026
 ![This is a snapshot of fire outbreaks throughout the United States](images/Wildfire_map.png)
