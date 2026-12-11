@@ -1,6 +1,5 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[kilauea Displacement](kilauea.html) | [New York Covid-19](NYCovid19.html) |
-[United States Wildfires](USwildfire.html) | [Lake District National Park](Lake.html)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [kilauea Displacement](kilauea.html) | [New York Covid-19](NYCovid19.html) | [United States Wildfires](USwildfire.html) | [Lake District National Park](Lake.html)
+
 
 ---
 ## Kilauea Volcanic Eruption of 2018
