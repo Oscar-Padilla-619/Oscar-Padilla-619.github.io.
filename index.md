@@ -6,6 +6,7 @@
 
 # Oscar Alfredo Padilla Jr
 I am a full time student working towards A.S. in Geology and Mathematics then pursing my A.S. in Land Survey.  
+
 ---
 ## Projects
 ### [Kilauea Displacement](kilauea.html)
