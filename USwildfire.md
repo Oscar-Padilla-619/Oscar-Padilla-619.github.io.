@@ -4,24 +4,23 @@
 
 ---
 
-# [Map title: what it shows, not "Lab 7"]
-**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel]
-**Completed:** [Month Year]
-![Description of the map for screen readers](images/yourfile.png)
-*Interactive version, live as of [Month Year]: [public link]*
+# [Fire Outbreaks within The United States]
+**Tools:** ArcGIS Online
+**Completed:** November 2026
+![This is a snapshot of fire outbreaks throughout the United States](images/Wildfire_map.png)
+*Interactive version, live as of November 2026: [[public link](https://www.arcgis.com/apps/dashboards/5fdc6435af704dcba4975f53991a8f92)]*
 ## The question
-[What geographic question does this map answer?]
+This map was designed with the lens of locating active fires within the United States along with gathering information on the amount of destruction has occurred throughout the nation where the fires have impacted. 
 ## Data
 [Dataset, publisher, year, where you got it.]
 ## Method
-[Three to five sentences. Name the tools and the order you used
-them in. Someone with ArcGIS Pro open should be able to follow this.]
+The method that was used was pulling a living base layer that pulled data on fire instances across the US to be further utilized into making a interactive dashboard. Using a system of layers and popups, I was able to create a live dashboard that would allow for a user to click on a fire symbol and view a snapshot of the fire's progression along with its size. The data takes information on a 15 minute interval to prevent constate pining to the host severs, but also allow for a quick update on fire events around the United States. 
 ## A design choice I made and why
-[One specific decision and the reason behind it.]
+One design choice that I made for this map is that I decided to not include the fire data regarding Canada as it was outside the scope of the map and the dashboard that was created soon after.
 ## A limitation of this map
-[What this map cannot tell the reader. Every map has one.]
+A limitation of this map has is that the amount of information that is portrayed on the map. The fire symbols give a vague and generalized size and severity of the fire that it is showing.
 ## What I would do differently
-[One thing. Better data, a different method, a question you would
-ask instead. This is not an apology, it is what revision looks like.]
+One thing that I would do differently in this project would be collecting data on the perimeter  of the fires but also where the active fronts are and contained fronts. having this information would help users infer the direction of the fire, how controlled it is compared to other fires, but also how first responders are able to better adequate their personal to active fronts then contained fronts.
+
 ---
 [Back to all projects](index.html)
