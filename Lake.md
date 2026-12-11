@@ -12,7 +12,16 @@
 ## The question
 The geographic question that this map answers is that of the location of each fell within the national park and information regarding the fell. this was published onto a web story board for a international audience to interact with to bring tourism to the park.
 ## Data
-[Dataset, publisher, year, where you got it.]
+Basemap: [GB Light Grey](https://tiles.arcgis.com/tiles/qHLhLQrcvEnxjtPr/arcgis/rest/services/GB_Basemap_v1/VectorTileServer), [GB Hillshade](https://tiles.arcgis.com/tiles/qHLhLQrcvEnxjtPr/arcgis/rest/services/GB_Hillshade/MapServer), and [GB Cartographic](https://tiles.arcgis.com/tiles/qHLhLQrcvEnxjtPr/arcgis/rest/services/GB_Basemap_v1/VectorTileServer): Contains OS data © Crown Copyright and database right 2023 Contains data from OS Zoomstack, all are hyperlinked to the data sites
+
+Fells: Adapted from The Database of British and Irish Hills v18
+
+Lakes: Open Government License v3 (OGL) © Contains data supplied by UK Centre for Ecology &Hydrology. © Contains Ordnance Survey Data. Acknowledgement: Taylor, P.J. (2021). Spatial inventory of UK waterbodies. NERC EDS Environmental Information Data Centre(Dataset). https://doi.org/10.5285/b6b92ce3-dcd7-4f0b-8e43-e937ddf1d4eb [link for ArcGIS Online](https://services3.arcgis.com/Bb8lfThdhugyc4G3/arcgis/rest/services/UK_Lakes/FeatureServer)
+
+Nation Parks: © Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2024. [Link for National Parks data](https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/National_Parks_England/FeatureServer)
+
+Rivers: Contains OS data © Crown Copyright and database right 2024 [Link to Rivers data](https://services.arcgis.com/qHLhLQrcvEnxjtPr/arcgis/rest/services/OS_OpenRivers/FeatureServer)
+
 ## Method
 This map was built from the base layer and up to ensure that the map was designed around the parameters that were set for it. Building the base layer from scratch enable me to control the layering of the map to have specific  cut offs for each layer. From this I built a system of popups that included information regarding each fell within the popup panel that would link to a photo of the fells peak along with the height of the fell's peak. With everything in place, I was able to make the map story board by using the layers that I had made along with the popups to give a seamless experience using the web story board.
 ## A design choice I made and why
