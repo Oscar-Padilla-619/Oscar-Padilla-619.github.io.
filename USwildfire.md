@@ -12,7 +12,12 @@
 ## The question
 This map was designed with the lens of locating active fires within the United States along with gathering information on the amount of destruction has occurred throughout the nation where the fires have impacted. 
 ## Data
-[Dataset, publisher, year, where you got it.]
+USA Current Wildfires: US Department of the Interior, Office of Wildland Fire
+Wildfire points are sourced from [Integrated Reporting of Wildland-Fire Information
+(IRWIN)](https://www.wildfire.gov/application/irwin-integrated-reporting-wildfire-information) and perimeters from [National Interagency Fire Center (NIFC)](https://data-nifc.opendata.arcgis.com/) 
+
+Human Geography Dark Map: Esri, TomTom, Garmin, FAO, NOAA, USGS, ©OpenStreetMap contributors, and the GIS User Community
+
 ## Method
 The method that was used was pulling a living base layer that pulled data on fire instances across the US to be further utilized into making a interactive dashboard. Using a system of layers and popups, I was able to create a live dashboard that would allow for a user to click on a fire symbol and view a snapshot of the fire's progression along with its size. The data takes information on a 15 minute interval to prevent constate pining to the host severs, but also allow for a quick update on fire events around the United States. 
 ## A design choice I made and why
