@@ -4,6 +4,10 @@
 
 ---
 ## Kilauea Volcanic Eruption of 2018
+
+**Tools:** ArcGIS Online, StoryMaps
+**Completed:** September 2026
+
 ! [Short video of the map layers used to create a comparison of events during the Kilauea Volcanic Eruption in 2018](images/Kilauea_Eruption_Event_2018_OP_vid.mp4)
 
 *Interactive version, live as of October 2026: [[StroyApp](https://storymaps.arcgis.com/stories/71f2071d61f544c4a08dc0dc31eaaf54)]*
